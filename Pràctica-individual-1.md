@@ -1,1 +1,3 @@
 En aquesta practica s'ha creat una compte a GitHub i s'ha personalitzat per a ser una compte d'estudiant. S'ha creat un repositori, varies issues dintre del repositori i una pagina wiki on s'explica el procediment de la pràctica. També s'ha adquirit un "personal access token" per al repositori.
+
+Per conseguir el "personal access token" has de anar a settings -> developer tools -> personal access token -> generate new token. Aqui poses el nom que vulguis, no expiration i selecciones la primera casella on posa repo.
